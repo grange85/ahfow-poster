@@ -1,4 +1,4 @@
-name: Auto post YouTube videos
+name: Auto post YouTube shared videos
 
 on:
   schedule:
